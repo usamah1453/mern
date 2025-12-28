@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Javascript - OOP</h1>
+    <h3>Object Oriented Programing</h3>
+    <em>Open console</em>
+    <script>
+        // membuat class (sketsa)
+        class student{
+            // Properti: di panggil saat object di buat
+            constructor(name, role){
+                this.name = name;
+                this.role = role;
+            }
+            // Method: (fungsi yang ada di dalam class)
+            sapa() {
+                return `hallo, nama saya ${this.name}, saya adalah seorang ${this.role}`;
+            }
+            // Method static: bisa di panggil langsung tanpa membuat object
+            static help() {
+                return "Class ini digunakan untuk membuat user student";
+            }
+        }
+
+        // membuat object dari class student
+        const student1 = new student("Anto", "Programmer");
+        const student2 = new student("Anti", "Designer");
+        const student3 = new student("Asta", "Content Creator");
+
+        // student method static
+        console.log(student.help());
+
+        //Menjalankan method sapa dari object student1
+        console.log(student1.sapa());
+        console.log(student1.sapa());
+        console.log(student1.sapa());
+    </script>
+</body>
+</html>
